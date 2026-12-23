@@ -1,0 +1,246 @@
+{
+ "bab": 6,
+ "judul": "Bimbel Cerdas: satu siswa, tiga nama",
+ "cerita": [
+  "Bimbel Cerdas baru membeli dua laptop, tetapi keluhan orang tua justru bertambah: ditagih dua kali, nama salah di sertifikat, dan pesan jadwal tidak sampai.",
+  "Pemilik mengira laptopnya kurang bagus dan ingin membeli yang lebih mahal. Kamu diminta memeriksa dulu."
+ ],
+ "tugas": "telusuri masalahnya lewat lima komponen, lalu rapikan aturan datanya.",
+ "bukti": [
+  {
+   "judul": "Potongan daftar siswa",
+   "jenis": "tabel",
+   "kepala": [
+    "No",
+    "Nama",
+    "Kelas",
+    "HP orang tua",
+    "Tagihan"
+   ],
+   "baris": [
+    [
+     "14",
+     "M. Rizky",
+     "9A",
+     "0812-xxxx-11",
+     "Lunas"
+    ],
+    [
+     "57",
+     "Muhamad Rizki",
+     "9 A",
+     "(kosong)",
+     "Belum"
+    ],
+    [
+     "88",
+     "Rizky (9A)",
+     "IX-A",
+     "0812-xxxx-11",
+     "Belum"
+    ]
+   ]
+  },
+  {
+   "judul": "Hasil pemeriksaan 120 baris",
+   "jenis": "tabel",
+   "kepala": [
+    "Yang diperiksa",
+    "Jumlah"
+   ],
+   "baris": [
+    [
+     "Siswa tercatat lebih dari sekali",
+     "9 baris"
+    ],
+    [
+     "Nomor HP kosong",
+     "14 baris"
+    ],
+    [
+     "Penulisan kelas tidak seragam",
+     "31 baris"
+    ],
+    [
+     "Tagihan ganda bulan ini",
+     "4 orang tua"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Kelas tidak seragam",
+      "n": 31,
+      "label": "31 baris"
+     },
+     {
+      "j": "Nomor HP kosong",
+      "n": 14,
+      "label": "14 baris"
+     },
+     {
+      "j": "Siswa ganda",
+      "n": 9,
+      "label": "9 baris"
+     },
+     {
+      "j": "Tagihan ganda",
+      "n": 4,
+      "label": "4 orang"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Wawancara",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Admin pagi (Sari)",
+     "Kalau namanya tidak ketemu, saya ketik baru saja."
+    ],
+    [
+     "Admin sore (Bayu)",
+     "Saya punya berkas sendiri. Tiap Sabtu disalin ke laptop Sari."
+    ],
+    [
+     "Tutor",
+     "Nama di sertifikat saya ambil dari daftar yang mana, ya?"
+    ]
+   ]
+  },
+  {
+   "judul": "Peralatan",
+   "jenis": "catatan",
+   "isi": [
+    "Dua laptop baru, printer, dan Wi-Fi berjalan baik.",
+    "Lembar hitung biasa, tanpa pilihan isian; semua kolom bebas diketik.",
+    "Tidak ada panduan tertulis cara mendaftarkan siswa."
+   ]
+  }
+ ],
+ "dinilai": [
+  "Penyebab dilacak ke komponen yang tepat.",
+  "Kesimpulan memakai angka pemeriksaan.",
+  "Aturan data bisa langsung dijalankan admin."
+ ],
+ "komik": [
+  {
+   "latar": "kantor",
+   "ket": "Orang tua datang membawa dua tagihan.",
+   "tokoh": [
+    {
+     "n": "Ibu Rizky",
+     "gaya": "hijab",
+     "muka": "kaget",
+     "baju": "#b45309"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Anak saya satu, kok tagihannya dua?"
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Admin mencari namanya.",
+   "tokoh": [
+    {
+     "n": "Sari",
+     "gaya": "panjang",
+     "muka": "bingung",
+     "baju": "#0b7f7c"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Rizky yang mana? Ada tiga di sini."
+    ]
+   ]
+  },
+  {
+   "latar": "rapat",
+   "ket": "Pemilik punya dugaan.",
+   "tokoh": [
+    {
+     "n": "Pemilik",
+     "gaya": "pendek",
+     "muka": "cemas",
+     "baju": "#1d4ed8",
+     "x": 25
+    },
+    {
+     "n": "Kamu",
+     "gaya": "pendek",
+     "muka": "biasa",
+     "baju": "#7c3aed",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Beli laptop lebih mahal saja?"
+    ],
+    [
+     1,
+     "Kita periksa dulu sebabnya."
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "dokumen",
+   "nilai": "120",
+   "label": "baris diperiksa"
+  },
+  {
+   "ikon": "orang",
+   "nilai": "9",
+   "label": "siswa tercatat ganda"
+  },
+  {
+   "ikon": "ponsel",
+   "nilai": "14",
+   "label": "nomor HP kosong"
+  },
+  {
+   "ikon": "uang",
+   "nilai": "4",
+   "label": "tagihan ganda"
+  }
+ ],
+ "gambar": {
+  "judul": "Dari pendaftaran sampai salah tagih",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Daftar",
+     "k": "nama diketik bebas",
+     "ikon": "dokumen"
+    },
+    {
+     "j": "Dua berkas",
+     "k": "pagi dan sore terpisah",
+     "ikon": "komputer"
+    },
+    {
+     "j": "Disalin",
+     "k": "tiap Sabtu",
+     "ikon": "putar"
+    },
+    {
+     "j": "Ditagih",
+     "k": "satu siswa, dua baris",
+     "ikon": "awas"
+    }
+   ]
+  }
+ }
+}

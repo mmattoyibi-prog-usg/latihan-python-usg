@@ -60,6 +60,15 @@ cek("jawaban lama berupa teks bebas tidak hilang", teksKeTabel("teks lama", 2, 2
 // ---------- tugas praktik ----------
 // Satu susunan yang wajar per bab (hanya untuk uji): harus memenuhi semua pemeriksaan.
 const WAJAR = {
+  1: { s: "buku", a: "Alasan contoh untuk pengujian saja.", isi: { catat: ["sisa", "acara"], olah: ["banding"], tahu: ["pola"], putus: ["sesuai"], balik: ["cek"] } },
+  2: { s: "sepakat", a: "Alasan contoh untuk pengujian saja.", pilih: { "dapur.habis": "hari", "dapur.produk": "minggu", "dapur.ringkas": "tidak", "cabang.habis": "hari", "cabang.produk": "minggu", "cabang.ringkas": "bulan", "pemilik.habis": "tidak", "pemilik.produk": "bulan", "pemilik.ringkas": "bulan", arti: "sama", kurang: "tulis" } },
+  4: { s: "arah", a: "Alasan contoh untuk pengujian saja.", pilih: { desain1: "memori", kasir: "tetap", tempat: "bersama", versi: "folder", cadang: "harian", coba: "ya", hapus: "satu" } },
+  6: { s: "sheet", a: "Alasan contoh untuk pengujian saja.", pilih: { kenal: "nomor", kelas: "daftar", hp: "wajib", berkas: "satu", tambah: "cari", periksa: "bulanan", lihat: "admin" } },
+  11: { s: "laporan", a: "Alasan contoh untuk pengujian saja.", isi: { tps: ["struk", "bayar"], mis: ["mingguan", "buang"], dss: ["hapus", "harga"], eis: ["satu"] } },
+  17: { s: "papan", a: "Alasan contoh untuk pengujian saja.", isi: { wajib: ["hp", "status", "stok", "kabar"], nanti: ["riwayat", "laporan"], tolak: ["layar", "kamera"] } },
+  18: { s: "syarat", a: "Alasan contoh untuk pengujian saja.", atas: ["mulai", "syarat", "serah"], putus: "lengkap", ya: ["ketik", "ttd", "kabar"], tidak: ["semua"], bawah: ["selesai"] },
+  19: { s: "rangkai", a: "Alasan contoh untuk pengujian saja.", isi: { rencana: ["tujuan", "biaya"], analisis: ["wawancara", "daftar"], rancang: ["sketsa", "akses"], bangun: ["siapkan", "pindah"], uji: ["dua", "hitung"], rawat: ["damping", "perbaiki"] } },
+  20: { s: "bertahap", a: "Alasan contoh untuk pengujian saja.", atas: ["mulai", "dengar", "benahi", "latih", "coba"], putus: "lulus", ya: ["semua"], tidak: ["ulang"], bawah: ["pantau", "selesai"] },
   15: { s: "kertas", a: "Karena label sering lepas dan nota tanpa nomor.", atas: ["mulai", "terima", "nomor", "cuci", "rak", "nota"], putus: "cocok", ya: ["serah"], tidak: ["cari"], bawah: ["selesai"] },
   16: { s: "formulir", a: "Data disalin ulang 70 menit dan sinyal lemah.", isi: { b1: ["amati", "contoh", "coba"], b2: ["akses", "bangun"], b3: ["uji", "latih", "pakai"] } },
   10: { s: "digital", a: "Data diminta berlebihan tanpa penjelasan.", pilih: { nama: "wajib", hp: "wajib", jumlah: "wajib", alamat: "boleh", agama: "jangan", sakit: "jangan", kontak: "jangan", ktp: "jangan", tujuan: "ada", promosi: "pilih", tunggak: "pribadi", tolak: "alasan", tanpahp: "petugas" } },
@@ -84,7 +93,7 @@ for (const m of baca("data", "kuliah", "konsep-sistem-informasi", "materi.json")
     cek(`${w}: ringkasan PDF memuat solusi dan susunan`, ringkas(k, baik).length >= 5 && ringkas(k, baik)[0].includes("Solusi dipilih: ") && !ringkas(k, baik).join().includes("undefined"));
   }
 }
-cek("lima tugas praktik, satu per minggu 11-15", adaPraktik === 5);
+cek("empat belas tugas praktik: minggu 1-7, 9, 10 (sembilan) dan 11-15 (lima)", adaPraktik === 14);
 const bab = (n) => baca("data", "kuliah", "konsep-sistem-informasi", "materi.json").find((x) => x.bab === n).lembar.find((x) => x.jenis);
 const nilai = (n, ubahan) => periksa(bab(n), bacaPraktik(bab(n), JSON.stringify({ ...kosong(bab(n)), ...WAJAR[n], ...ubahan })));
 cek("alur: mencuci sebelum memberi nomor ketahuan", nilai(15, { atas: ["mulai", "cuci", "nomor"] }).filter((x) => !x.ok).length === 1);

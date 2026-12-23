@@ -1,0 +1,216 @@
+{
+ "bab": 11,
+ "judul": "Kafe Senja: satu mesin kasir, banyak pertanyaan",
+ "cerita": [
+  "Kafe Senja memakai kasir digital sejak enam bulan lalu. Semua transaksi tersimpan, tetapi dipakai hanya untuk mencetak struk.",
+  "Tiga orang datang dengan pertanyaan berbeda, dan semuanya dijawab dengan berkas yang sama: 1.240 baris transaksi."
+ ],
+ "tugas": "tentukan jenis sistem yang cocok untuk tiap pertanyaan, lalu siapkan satu keputusan dengan data.",
+ "bukti": [
+  {
+   "judul": "Ringkasan bulan ini",
+   "jenis": "tabel",
+   "kepala": [
+    "Yang dihitung",
+    "Jumlah"
+   ],
+   "baris": [
+    [
+     "Transaksi",
+     "1.240"
+    ],
+    [
+     "Menu yang dijual",
+     "32"
+    ],
+    [
+     "Porsi terjual dari 5 menu teratas",
+     "61 persen"
+    ],
+    [
+     "Menu yang terjual kurang dari 10 porsi",
+     "9"
+    ],
+    [
+     "Bahan yang dibuang",
+     "Rp1.350.000"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "5 menu teratas",
+      "n": 61,
+      "label": "61 persen"
+     },
+     {
+      "j": "27 menu lainnya",
+      "n": 39,
+      "label": "39 persen"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Tiga pertanyaan",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Kasir (Tio)",
+     "Pesanan meja 7 sudah dibayar belum?"
+    ],
+    [
+     "Manajer (Maya)",
+     "Menu apa yang turun bulan ini dibanding bulan lalu?"
+    ],
+    [
+     "Pemilik (Pak Arif)",
+     "Kalau sembilan menu sepi dihapus, apa yang terjadi?"
+    ]
+   ]
+  },
+  {
+   "judul": "Berkas yang dikirim ke semua orang",
+   "jenis": "layar",
+   "kepala": "transaksi_bulan_ini.xlsx",
+   "isi": [
+    "1.240 baris, 14 kolom",
+    "Tidak ada ringkasan",
+    "Tidak ada pembanding bulan lalu"
+   ]
+  },
+  {
+   "judul": "Keterangan Maya",
+   "jenis": "catatan",
+   "isi": [
+    "Dua dari sembilan menu sepi baru dijual seminggu.",
+    "Bahan terbuang paling banyak dari menu yang sepi.",
+    "Satu menu sepi adalah makanan anak; keluarga sering mencarinya."
+   ]
+  }
+ ],
+ "dinilai": [
+  "Jenis sistem dipilih dari pertanyaannya, bukan dari nama aplikasinya.",
+  "Ukuran punya arti dan pembanding yang jelas.",
+  "Keputusan mempertimbangkan pengecualian."
+ ],
+ "komik": [
+  {
+   "latar": "toko",
+   "ket": "Tio mencari satu transaksi.",
+   "tokoh": [
+    {
+     "n": "Tio",
+     "gaya": "pendek",
+     "muka": "biasa",
+     "baju": "#0b7f7c"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Meja 7 sudah bayar belum, ya?"
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Maya membuka berkas yang sama.",
+   "tokoh": [
+    {
+     "n": "Maya",
+     "gaya": "hijab",
+     "muka": "bingung",
+     "baju": "#7c3aed"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "1.240 baris. Yang turun yang mana?"
+    ]
+   ]
+  },
+  {
+   "latar": "rapat",
+   "ket": "Pak Arif ingin memutuskan.",
+   "tokoh": [
+    {
+     "n": "Pak Arif",
+     "gaya": "pendek",
+     "muka": "cemas",
+     "baju": "#1d4ed8",
+     "x": 25
+    },
+    {
+     "n": "Maya",
+     "gaya": "hijab",
+     "muka": "biasa",
+     "baju": "#7c3aed",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Hapus saja semua menu yang sepi?"
+    ],
+    [
+     1,
+     "Sebentar, Pak. Ada yang baru seminggu."
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "dokumen",
+   "nilai": "1.240",
+   "label": "transaksi sebulan"
+  },
+  {
+   "ikon": "buku",
+   "nilai": "32",
+   "label": "menu dijual"
+  },
+  {
+   "ikon": "awas",
+   "nilai": "9",
+   "label": "menu hampir tidak laku"
+  },
+  {
+   "ikon": "uang",
+   "nilai": "Rp1,35 jt",
+   "label": "bahan dibuang"
+  }
+ ],
+ "gambar": {
+  "judul": "Satu data, empat jenis sistem",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Mencatat",
+     "k": "TPS: transaksi",
+     "ikon": "komputer"
+    },
+    {
+     "j": "Melaporkan",
+     "k": "MIS: ringkasan berkala",
+     "ikon": "dokumen"
+    },
+    {
+     "j": "Membandingkan",
+     "k": "DSS: bagaimana kalau",
+     "ikon": "timbang"
+    },
+    {
+     "j": "Meringkas",
+     "k": "EIS: untuk pimpinan",
+     "ikon": "mata"
+    }
+   ]
+  }
+ }
+}

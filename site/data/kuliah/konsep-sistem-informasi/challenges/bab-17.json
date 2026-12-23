@@ -1,0 +1,41 @@
+{
+ "bab": 17,
+ "jenis": "konsep",
+ "judul": "Kebutuhan di balik permintaan",
+ "soal": [
+  "Koperasi Maju Bersama meminta “aplikasi modern”. Sebelum menyetujui apa pun, pastikan kebutuhannya.",
+  "Soal pilih semua yang benar bisa punya lebih dari satu jawaban. Lulus bila skor minimal 70 persen."
+ ],
+ "rujukan": [
+  "Materi bergambar Bab 17 (Minggu 4 menurut RPS)",
+  "Valacich, J. S., & George, J. F. (2020). Modern Systems Analysis and Design (9th ed.). Pearson. (tercantum di RPS)",
+  "Buku ajar Bab II (sistem informasi dalam organisasi)"
+ ],
+ "lulus": 0.7,
+ "petunjuk": [
+  {
+   "jenis": "teks",
+   "isi": "Tanyakan selalu: masalah mana yang selesai kalau permintaan ini dipenuhi?"
+  },
+  {
+   "jenis": "buku",
+   "isi": "Buku ajar Bab II membantu mengenali keputusan tiap tingkat organisasi."
+  },
+  {
+   "jenis": "video",
+   "isi": "Buka materi bergambar Bab 17, terutama slide masalah, keinginan, kebutuhan."
+  }
+ ],
+ "butir": [
+  {"tipe": "pilgan", "tanya": "Mana yang merupakan masalah, bukan keinginan?", "opsi": ["Kami ingin aplikasi modern", "12 dari 50 anggota menunggu lebih dari 15 menit", "Sebaiknya ada layar besar", "Kami mau seperti bank"], "benar": 1, "penjelasan": "Masalah menyebut akibat yang dirasakan dan bisa diperiksa."},
+  {"tipe": "seret", "tanya": "Pilah pernyataan berikut.", "wadah": [{"id": "i", "nama": "Keinginan"}, {"id": "k", "nama": "Kebutuhan"}], "butir": [{"teks": "Tampilan berwarna emas", "wadah": "i"}, {"teks": "Aplikasi yang sedang populer", "wadah": "i"}, {"teks": "Layar sentuh di pintu masuk", "wadah": "i"}, {"teks": "Riwayat setoran bisa dicari per anggota", "wadah": "k"}, {"teks": "Tunggakan terlihat sebelum pinjaman baru disetujui", "wadah": "k"}, {"teks": "Bendahara tahu kebutuhan uang tunai besok", "wadah": "k"}], "penjelasan": "Kebutuhan terkait langsung dengan pekerjaan atau keputusan."},
+  {"tipe": "urutkan", "tanya": "Urutkan cara menggali kebutuhan.", "langkah": ["Dengarkan keluhan", "Buktikan masalahnya dengan pengamatan", "Cari informasi yang kurang", "Tulis kebutuhan yang bisa diuji", "Pilih bentuk solusinya"], "penjelasan": "Alat dipilih paling akhir."},
+  {"tipe": "cocokkan", "tanya": "Pasangkan orang dengan informasi yang paling ia butuhkan.", "pasangan": [["Petugas loket", "Saldo anggota yang sedang dilayani"], ["Bendahara", "Uang masuk dan keluar hari ini"], ["Ketua", "Ringkasan pinjaman yang menunggak"], ["Anggota", "Riwayat setorannya sendiri"]], "penjelasan": "Kebutuhan informasi mengikuti pekerjaan dan keputusannya."},
+  {"tipe": "banyak", "tanya": "Siapa yang perlu didengar sebelum sistem loket diubah? Pilih semua.", "opsi": ["Petugas yang memakainya setiap hari", "Anggota yang dilayani", "Bendahara yang memakai datanya", "Hanya penjual aplikasi", "Hanya orang yang membayar"], "benar": [0, 1, 2], "penjelasan": "Pemakai, penerima layanan, dan pengguna data punya kebutuhan berbeda."},
+  {"tipe": "pilgan", "tanya": "Kebutuhan mana yang bisa diuji?", "opsi": ["Sistem harus bagus", "Sistem harus cepat", "Petugas menemukan saldo dalam 60 detik pada 10 percobaan", "Sistem harus disukai semua orang"], "benar": 2, "penjelasan": "Ada tindakan, ukuran, dan cara mencobanya."},
+  {"tipe": "pilgan", "tanya": "Dampaknya besar dan usahanya kecil. Sebaiknya…", "opsi": ["Dikerjakan dulu", "Ditolak", "Ditunda sampai tahun depan", "Menunggu aplikasi selesai"], "benar": 0, "penjelasan": "Hasilnya cepat terasa dengan usaha sedikit."},
+  {"tipe": "banyak", "tanya": "Pertanyaan wawancara mana yang baik? Pilih semua.", "opsi": ["Ceritakan terakhir kali hal itu terjadi", "Seberapa sering dalam seminggu?", "Bapak setuju aplikasi ini bagus, kan?", "Sekarang bagaimana cara mengatasinya?", "Pasti lebih suka digital, bukan?"], "benar": [0, 1, 3], "penjelasan": "Pertanyaan yang mengarahkan hanya menghasilkan jawaban yang kita harapkan."},
+  {"tipe": "pilgan", "tanya": "Dua buku mencatat saldo berbeda untuk anggota yang sama. Kebutuhan utamanya?", "opsi": ["Buku yang lebih tebal", "Satu catatan saldo yang menjadi acuan", "Petugas yang lebih banyak", "Printer baru"], "benar": 1, "penjelasan": "Selama ada dua acuan, perbedaan akan terus muncul."},
+  {"tipe": "pilgan", "tanya": "Permintaan ditolak karena tidak ada buktinya. Cara menyampaikan yang tepat?", "opsi": ["Diam saja supaya tidak menyinggung", "Jelaskan masalah yang didahulukan dan kapan permintaan itu ditinjau lagi", "Katakan idenya buruk", "Kerjakan diam-diam"], "benar": 1, "penjelasan": "Menolak dengan alasan dan waktu tinjau menjaga kepercayaan."}
+ ]
+}

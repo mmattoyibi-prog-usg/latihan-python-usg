@@ -1,0 +1,230 @@
+{
+ "bab": 2,
+ "judul": "Toko Roti Melati: tiga laporan, tiga angka",
+ "cerita": [
+  "Toko Roti Melati punya dapur dan dua cabang. Pada rapat Senin, tiga orang menyebut angka roti hari Sabtu yang berbeda, dan rapat habis untuk berdebat siapa yang salah.",
+  "Pemilik, Pak Hendra, sebenarnya hanya ingin tahu satu hal: apakah cabang Timur layak diteruskan?"
+ ],
+ "tugas": "jelaskan mengapa angkanya berbeda, lalu tentukan laporan yang tepat untuk tiap orang.",
+ "bukti": [
+  {
+   "judul": "Rapat Senin pagi",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Dapur (Wawan)",
+     "Sabtu kami buat 450 roti."
+    ],
+    [
+     "Pengiriman (Nita)",
+     "Bukan, yang keluar ke toko 431."
+    ],
+    [
+     "Kasir (Dewi)",
+     "Yang benar 412. Itu yang dibayar."
+    ],
+    [
+     "Pak Hendra",
+     "Jadi yang mana? Saya mau putuskan cabang Timur!"
+    ]
+   ]
+  },
+  {
+   "judul": "Penjualan per cabang (roti dibayar)",
+   "jenis": "tabel",
+   "kepala": [
+    "Minggu",
+    "Cabang Barat",
+    "Cabang Timur"
+   ],
+   "baris": [
+    [
+     "1",
+     "1.310",
+     "840"
+    ],
+    [
+     "2",
+     "1.290",
+     "760"
+    ],
+    [
+     "3",
+     "1.330",
+     "690"
+    ],
+    [
+     "4",
+     "1.320",
+     "610"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Timur minggu 1",
+      "n": 840,
+      "label": "840"
+     },
+     {
+      "j": "Timur minggu 2",
+      "n": 760,
+      "label": "760"
+     },
+     {
+      "j": "Timur minggu 3",
+      "n": 690,
+      "label": "690"
+     },
+     {
+      "j": "Timur minggu 4",
+      "n": 610,
+      "label": "610"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Laporan yang dibagikan sekarang",
+   "jenis": "catatan",
+   "isi": [
+    "Satu berkas 14 halaman, isinya semua transaksi sebulan.",
+    "Dikirim ke semua orang tiap tanggal 5.",
+    "Dapur baru tahu roti cokelat habis dari keluhan pembeli."
+   ]
+  },
+  {
+   "judul": "Yang diinginkan tiap orang",
+   "jenis": "catatan",
+   "isi": [
+    "Wawan (dapur): besok pagi harus membuat roti apa dan berapa?",
+    "Dewi (kepala cabang Timur): produk mana yang turun beberapa minggu ini?",
+    "Pak Hendra (pemilik): cabang Timur diteruskan, dipindah, atau ditutup?"
+   ]
+  }
+ ],
+ "dinilai": [
+  "Perbedaan angka dijelaskan sebagai perbedaan arti, bukan kesalahan orang.",
+  "Laporan disesuaikan dengan keputusan pembacanya.",
+  "Usulan menyebut siapa yang menyepakati arti angka."
+ ],
+ "komik": [
+  {
+   "latar": "rapat",
+   "ket": "Senin pagi, tiga angka berbeda.",
+   "tokoh": [
+    {
+     "n": "Wawan",
+     "gaya": "pendek",
+     "muka": "biasa",
+     "baju": "#b45309",
+     "x": 25
+    },
+    {
+     "n": "Dewi",
+     "gaya": "hijab",
+     "muka": "cemas",
+     "baju": "#0b7f7c",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "450!"
+    ],
+    [
+     1,
+     "412!"
+    ]
+   ]
+  },
+  {
+   "latar": "toko",
+   "ket": "Di toko, pembeli kecewa.",
+   "tokoh": [
+    {
+     "n": "Pembeli",
+     "gaya": "panjang",
+     "muka": "bingung",
+     "baju": "#7c3aed"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Roti cokelatnya habis lagi?"
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Pak Hendra membuka laporan 14 halaman.",
+   "tokoh": [
+    {
+     "n": "Pak Hendra",
+     "gaya": "pendek",
+     "muka": "bingung",
+     "baju": "#1d4ed8"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Jawabannya di halaman berapa?"
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "toko",
+   "nilai": "450",
+   "label": "dibuat dapur"
+  },
+  {
+   "ikon": "truk",
+   "nilai": "431",
+   "label": "dikirim ke toko"
+  },
+  {
+   "ikon": "uang",
+   "nilai": "412",
+   "label": "dibayar pembeli"
+  },
+  {
+   "ikon": "dokumen",
+   "nilai": "14",
+   "label": "halaman laporan"
+  }
+ ],
+ "gambar": {
+  "judul": "Perjalanan roti hari Sabtu",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Dibuat",
+     "k": "450 roti",
+     "ikon": "toko"
+    },
+    {
+     "j": "Dikirim",
+     "k": "431, sisanya cacat atau disimpan",
+     "ikon": "truk"
+    },
+    {
+     "j": "Dibayar",
+     "k": "412",
+     "ikon": "uang"
+    },
+    {
+     "j": "Sisa toko",
+     "k": "19 roti",
+     "ikon": "kotak"
+    }
+   ]
+  }
+ }
+}

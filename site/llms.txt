@@ -66,6 +66,10 @@ Bagaimana organisasi mengubah data menjadi keputusan: komponen, jenis, teknologi
 - [Bab 14: Tren Teknologi dan TI Global](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-14/): Menilai teknologi baru, komputasi awan, big data, IoT, kecerdasan buatan, mobile computing, transformasi digital, presentasi, dan portofolio.
 - [Bab 15: Analisis dan Perancangan Sistem (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-15/): Memetakan proses bisnis yang berjalan, merumuskan masalah dari pengamatan terukur, menggali kebutuhan, lalu menggambar flowchart, DFD, dan diagram UML.
 - [Bab 16: Studi Kasus Metode Pengembangan Sistem (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-16/): Menggali masalah pengguna menjadi rancangan sistem informasi, memilih waterfall, prototipe, atau agile, lalu menjalankannya dalam kelompok.
+- [Bab 17: Studi Kasus Kebutuhan Organisasi (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-17/): Membedakan masalah, keinginan, dan kebutuhan; mencari tahu siapa membutuhkan informasi apa; lalu menyusun prioritas yang bisa diuji.
+- [Bab 18: Sistem Informasi dan Proses Bisnis (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-18/): Mengenali proses bisnis, memetakan pelaku dan langkahnya, menemukan waktu tunggu dan pemborosan, lalu memperbaiki alur sebelum mengotomatiskannya.
+- [Bab 19: Pengembangan Sistem Informasi (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-19/): Mengenal enam tahap pengembangan (SDLC), menilai kelayakan, memilih membeli, membangun, atau merangkai, serta mengetahui peran tiap orang.
+- [Bab 20: Studi Kasus Pengembangan Sistem (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-20/): Belajar dari proyek yang berhasil dan gagal: melacak sebab di tiap tahap, membaca tanda bahaya, dan merancang peluncuran yang lebih aman.
 
 ## Pembuat
 

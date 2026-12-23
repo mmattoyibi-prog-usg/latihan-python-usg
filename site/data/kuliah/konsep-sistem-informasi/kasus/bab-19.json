@@ -1,0 +1,224 @@
+{
+ "bab": 19,
+ "judul": "SMP Harapan: presensi digital, mulai dari mana?",
+ "cerita": [
+  "SMP Harapan punya 540 siswa. Setiap Jumat, tata usaha menghabiskan tiga jam merekap presensi dari kertas, dan orang tua baru tahu anaknya membolos seminggu kemudian.",
+  "Kepala sekolah menyetujui pengembangan sistem presensi. Ada tiga tawaran, satu semester waktu, dan Rp5 juta. Kamu menjadi pendamping proyeknya."
+ ],
+ "tugas": "nilai kelayakannya, pilih jalur pengembangan, lalu susun tahap kerjanya.",
+ "bukti": [
+  {
+   "judul": "Keadaan sekarang",
+   "jenis": "tabel",
+   "kepala": [
+    "Yang diperiksa",
+    "Hasil"
+   ],
+   "baris": [
+    [
+     "Waktu merekap",
+     "3 jam tiap Jumat"
+    ],
+    [
+     "Rekap yang salah dari 120 yang dicek",
+     "14"
+    ],
+    [
+     "Orang tua diberi tahu",
+     "Rata-rata 7 hari kemudian"
+    ],
+    [
+     "Guru yang punya ponsel pintar",
+     "17 dari 18"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Rekap benar",
+      "n": 106,
+      "label": "106 dari 120"
+     },
+     {
+      "j": "Rekap salah",
+      "n": 14,
+      "label": "14 dari 120"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Tiga tawaran",
+   "jenis": "tabel",
+   "kepala": [
+    "Pilihan",
+    "Biaya",
+    "Waktu siap",
+    "Catatan"
+   ],
+   "baris": [
+    [
+     "Beli aplikasi presensi siap pakai",
+     "Rp3 juta setahun",
+     "2 minggu",
+     "Fitur tidak bisa diubah"
+    ],
+    [
+     "Bangun sendiri dengan pengembang",
+     "Rp20 juta",
+     "5 bulan",
+     "Sesuai keinginan, perlu perawatan"
+    ],
+    [
+     "Formulir dan lembar daring",
+     "Rp0",
+     "1 minggu",
+     "Dirangkai sendiri, laporan terbatas"
+    ]
+   ]
+  },
+  {
+   "judul": "Suara pemakai",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Guru (Bu Rina)",
+     "Jangan sampai mengabsen lebih lama daripada kertas."
+    ],
+    [
+     "Tata usaha (Pak Eko)",
+     "Saya butuh rekap per bulan untuk dinas."
+    ],
+    [
+     "Orang tua",
+     "Saya ingin tahu hari itu juga kalau anak saya tidak masuk."
+    ],
+    [
+     "Guru (Pak Darto)",
+     "Saya tidak terbiasa dengan ponsel. Nanti siapa yang membantu?"
+    ]
+   ]
+  },
+  {
+   "judul": "Keadaan sekolah",
+   "jenis": "catatan",
+   "isi": [
+    "Wi-Fi hanya kuat di ruang guru; sinyal seluler ada di semua kelas.",
+    "Data siswa sudah ada di lembar hitung tata usaha.",
+    "Belum ada aturan siapa boleh melihat data kehadiran."
+   ]
+  }
+ ],
+ "dinilai": [
+  "Kelayakan dinilai dari beberapa sisi, bukan biaya saja.",
+  "Jalur pengembangan cocok dengan waktu dan anggaran.",
+  "Tahapan urut dan pemakai dilibatkan sejak awal."
+ ],
+ "komik": [
+  {
+   "latar": "kelas",
+   "ket": "Pagi: presensi di kertas.",
+   "tokoh": [
+    {
+     "n": "Bu Rina",
+     "gaya": "hijab",
+     "muka": "biasa",
+     "baju": "#0b7f7c"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Dimas tidak masuk. Saya catat dulu."
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Jumat: tiga jam merekap.",
+   "tokoh": [
+    {
+     "n": "Pak Eko",
+     "gaya": "pendek",
+     "muka": "cemas",
+     "baju": "#1d4ed8"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Ini huruf S atau A, ya?"
+    ]
+   ]
+  },
+  {
+   "latar": "rumah",
+   "ket": "Orang tua menerima kabar.",
+   "tokoh": [
+    {
+     "n": "Ibu Dimas",
+     "gaya": "panjang",
+     "muka": "kaget",
+     "baju": "#b45309"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Bolosnya minggu lalu?!"
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "orang",
+   "nilai": "540",
+   "label": "siswa"
+  },
+  {
+   "ikon": "jam",
+   "nilai": "3 jam",
+   "label": "merekap tiap Jumat"
+  },
+  {
+   "ikon": "awas",
+   "nilai": "14/120",
+   "label": "rekap salah"
+  },
+  {
+   "ikon": "uang",
+   "nilai": "Rp5 jt",
+   "label": "anggaran"
+  }
+ ],
+ "gambar": {
+  "judul": "Dari kelas sampai orang tua",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Kelas",
+     "k": "dicatat di kertas",
+     "ikon": "buku"
+    },
+    {
+     "j": "Tata usaha",
+     "k": "dikumpulkan tiap hari",
+     "ikon": "dokumen"
+    },
+    {
+     "j": "Jumat",
+     "k": "direkap 3 jam",
+     "ikon": "jam"
+    },
+    {
+     "j": "Orang tua",
+     "k": "tahu 7 hari kemudian",
+     "ikon": "pesan"
+    }
+   ]
+  }
+ }
+}

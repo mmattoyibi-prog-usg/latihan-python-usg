@@ -1,0 +1,230 @@
+{
+ "bab": 18,
+ "judul": "Kelurahan Sukamaju: surat 15 menit yang makan waktu dua hari",
+ "cerita": [
+  "Warga Kelurahan Sukamaju mengeluh: mengurus surat keterangan usaha harus datang berkali-kali. Padahal menurut petugas, mengerjakannya hanya sebentar.",
+  "Pak Lurah ingin membuat formulir daring. Kamu diminta memastikan dulu alurnya benar, supaya antrean di loket tidak hanya pindah ke internet."
+ ],
+ "tugas": "gambarkan proses yang berjalan, temukan pemborosannya, lalu susun alur baru.",
+ "bukti": [
+  {
+   "judul": "Catatan lima hari",
+   "jenis": "tabel",
+   "kepala": [
+    "Yang dihitung",
+    "Jumlah"
+   ],
+   "baris": [
+    [
+     "Permohonan masuk",
+     "60"
+    ],
+    [
+     "Dikembalikan karena berkas kurang",
+     "21"
+    ],
+    [
+     "Waktu mengerjakan satu surat",
+     "15 menit"
+    ],
+    [
+     "Waktu sampai surat diterima",
+     "rata-rata 2 hari kerja"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Langsung lengkap",
+      "n": 39,
+      "label": "39 dari 60"
+     },
+     {
+      "j": "Dikembalikan",
+      "n": 21,
+      "label": "21 dari 60"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Di loket",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Warga (Bu Marni)",
+     "Kemarin ditolak karena kurang fotokopi KK. Hari ini kurang surat RT."
+    ],
+    [
+     "Petugas (Hadi)",
+     "Syaratnya saya jelaskan kalau berkasnya sudah saya periksa."
+    ],
+    [
+     "Petugas (Hadi)",
+     "Surat yang sudah jadi menunggu tanda tangan. Pak Lurah menandatangani sekali sehari."
+    ]
+   ]
+  },
+  {
+   "judul": "Alur yang berjalan sekarang",
+   "jenis": "catatan",
+   "isi": [
+    "1. Warga mengambil nomor dan menunggu.",
+    "2. Petugas memeriksa berkas; kalau kurang, warga pulang.",
+    "3. Petugas mengetik surat, menyalin data dari KTP.",
+    "4. Surat dicetak dan diparaf sekretaris.",
+    "5. Menunggu tanda tangan Pak Lurah.",
+    "6. Warga datang lagi menanyakan apakah sudah jadi."
+   ]
+  },
+  {
+   "judul": "Pengumuman di dinding",
+   "jenis": "layar",
+   "kepala": "SYARAT SURAT KETERANGAN",
+   "isi": [
+    "“Tanyakan kepada petugas”"
+   ]
+  }
+ ],
+ "dinilai": [
+  "Proses digambar apa adanya sebelum diperbaiki.",
+  "Waktu kerja dibedakan dari waktu menunggu.",
+  "Alur baru memeriksa kelengkapan di awal dan jalurnya lengkap."
+ ],
+ "komik": [
+  {
+   "latar": "kantor",
+   "ket": "Hari pertama: kurang fotokopi KK.",
+   "tokoh": [
+    {
+     "n": "Hadi",
+     "gaya": "pendek",
+     "muka": "biasa",
+     "baju": "#1d4ed8",
+     "x": 25
+    },
+    {
+     "n": "Bu Marni",
+     "gaya": "hijab",
+     "muka": "cemas",
+     "baju": "#b45309",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Kurang fotokopi KK, Bu."
+    ],
+    [
+     1,
+     "Baik, besok saya ke sini lagi."
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Hari kedua: kurang surat RT.",
+   "tokoh": [
+    {
+     "n": "Bu Marni",
+     "gaya": "hijab",
+     "muka": "kaget",
+     "baju": "#b45309"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Kenapa tidak dibilang dari kemarin?"
+    ]
+   ]
+  },
+  {
+   "latar": "rapat",
+   "ket": "Pak Lurah punya usul.",
+   "tokoh": [
+    {
+     "n": "Pak Lurah",
+     "gaya": "pendek",
+     "muka": "senang",
+     "baju": "#0b7f7c",
+     "x": 25
+    },
+    {
+     "n": "Kamu",
+     "gaya": "pendek",
+     "muka": "biasa",
+     "baju": "#7c3aed",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Kita buat formulir daring!"
+    ],
+    [
+     1,
+     "Alurnya kita benahi dulu, Pak."
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "dokumen",
+   "nilai": "60",
+   "label": "permohonan 5 hari"
+  },
+  {
+   "ikon": "putar",
+   "nilai": "21",
+   "label": "dikembalikan"
+  },
+  {
+   "ikon": "tangan",
+   "nilai": "15 menit",
+   "label": "waktu mengerjakan"
+  },
+  {
+   "ikon": "jam",
+   "nilai": "2 hari",
+   "label": "sampai diterima"
+  }
+ ],
+ "gambar": {
+  "judul": "Proses sekarang",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Antre",
+     "k": "ambil nomor",
+     "ikon": "orang"
+    },
+    {
+     "j": "Periksa",
+     "k": "35 persen dikembalikan",
+     "ikon": "cari"
+    },
+    {
+     "j": "Ketik",
+     "k": "15 menit",
+     "ikon": "komputer"
+    },
+    {
+     "j": "Tunggu",
+     "k": "tanda tangan sekali sehari",
+     "ikon": "jam"
+    },
+    {
+     "j": "Ambil",
+     "k": "warga datang lagi",
+     "ikon": "dokumen"
+    }
+   ]
+  }
+ }
+}

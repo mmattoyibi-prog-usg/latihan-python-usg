@@ -1,0 +1,236 @@
+{
+ "bab": 20,
+ "judul": "Rumah Makan Padang Raya: aplikasinya jadi, tidak dipakai",
+ "cerita": [
+  "Rumah Makan Padang Raya membayar Rp18 juta untuk aplikasi pesanan di tablet. Lima bulan kemudian aplikasinya selesai, tepat seperti yang diminta pemilik.",
+  "Dua minggu setelah diluncurkan, semua pelayan kembali memakai kertas. Kamu diminta mencari tahu apa yang salah dan apa yang masih bisa diselamatkan."
+ ],
+ "tugas": "susun kronologinya, cari sebab di tiap tahap, lalu rancang peluncuran ulang.",
+ "bukti": [
+  {
+   "judul": "Kronologi proyek",
+   "jenis": "tabel",
+   "kepala": [
+    "Bulan",
+    "Yang terjadi"
+   ],
+   "baris": [
+    [
+     "1",
+     "Pemilik menjelaskan keinginan kepada pengembang; pelayan tidak diajak"
+    ],
+    [
+     "2 sampai 4",
+     "Pengembang bekerja; tidak ada contoh yang ditunjukkan"
+    ],
+    [
+     "5",
+     "Aplikasi diserahkan, diuji pengembang dengan 3 menu"
+    ],
+    [
+     "5, minggu ke-3",
+     "Diluncurkan Sabtu malam, saat paling ramai"
+    ],
+    [
+     "5, minggu ke-4",
+     "Pelayan kembali ke kertas"
+    ]
+   ]
+  },
+  {
+   "judul": "Sabtu malam pertama",
+   "jenis": "tabel",
+   "kepala": [
+    "Yang dihitung",
+    "Kertas (biasa)",
+    "Aplikasi"
+   ],
+   "baris": [
+    [
+     "Waktu mencatat satu meja",
+     "1 menit",
+     "4 menit"
+    ],
+    [
+     "Pesanan salah",
+     "2 dari 60",
+     "11 dari 60"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Kertas",
+      "n": 1,
+      "label": "1 menit"
+     },
+     {
+      "j": "Aplikasi",
+      "n": 4,
+      "label": "4 menit"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Kata pemakainya",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Pelayan (Uda Rizal)",
+     "Kami menyebut lauk per piring. Di aplikasi harus mencari dari 85 menu satu per satu."
+    ],
+    [
+     "Pelayan (Santi)",
+     "Latihannya sepuluh menit sebelum buka."
+    ],
+    [
+     "Dapur",
+     "Pesanan tambahan tidak muncul di layar dapur."
+    ],
+    [
+     "Pemilik",
+     "Padahal semua yang saya minta sudah dibuat."
+    ]
+   ]
+  },
+  {
+   "judul": "Yang masih baik",
+   "jenis": "catatan",
+   "isi": [
+    "Tablet dan jaringan berjalan lancar.",
+    "Hitungan total dan laporan harian benar.",
+    "Pengembang bersedia memperbaiki selama sebulan."
+   ]
+  }
+ ],
+ "dinilai": [
+  "Sebab ditelusuri per tahap, bukan menyalahkan satu orang.",
+  "Perbaikan dipilih dari bukti pemakaian.",
+  "Peluncuran ulang punya uji coba dan jalan mundur."
+ ],
+ "komik": [
+  {
+   "latar": "toko",
+   "ket": "Sabtu malam: aplikasi diluncurkan.",
+   "tokoh": [
+    {
+     "n": "Uda Rizal",
+     "gaya": "pendek",
+     "muka": "cemas",
+     "baju": "#be123c"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Rendang di mana, ya? Ada 85 menu!"
+    ]
+   ]
+  },
+  {
+   "latar": "toko",
+   "ket": "Pesanan tambahan hilang.",
+   "tokoh": [
+    {
+     "n": "Pembeli",
+     "gaya": "panjang",
+     "muka": "bingung",
+     "baju": "#1d4ed8",
+     "x": 25
+    },
+    {
+     "n": "Santi",
+     "gaya": "hijab",
+     "muka": "kaget",
+     "baju": "#0b7f7c",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Telur dadarnya mana, Mbak?"
+    ],
+    [
+     1,
+     "Tidak masuk ke dapur…"
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Dua minggu kemudian.",
+   "tokoh": [
+    {
+     "n": "Pemilik",
+     "gaya": "pendek",
+     "muka": "bingung",
+     "baju": "#7c3aed"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Rp18 juta, kok kembali ke kertas?"
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "uang",
+   "nilai": "Rp18 jt",
+   "label": "biaya aplikasi"
+  },
+  {
+   "ikon": "kalender",
+   "nilai": "5 bulan",
+   "label": "dikerjakan"
+  },
+  {
+   "ikon": "jam",
+   "nilai": "4 menit",
+   "label": "mencatat satu meja"
+  },
+  {
+   "ikon": "awas",
+   "nilai": "11/60",
+   "label": "pesanan salah"
+  }
+ ],
+ "gambar": {
+  "judul": "Lima bulan proyek",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Diminta",
+     "k": "hanya pemilik bicara",
+     "ikon": "pesan"
+    },
+    {
+     "j": "Dibangun",
+     "k": "3 bulan tanpa contoh",
+     "ikon": "komputer"
+    },
+    {
+     "j": "Diuji",
+     "k": "3 dari 85 menu",
+     "ikon": "cari"
+    },
+    {
+     "j": "Diluncurkan",
+     "k": "Sabtu malam",
+     "ikon": "kalender"
+    },
+    {
+     "j": "Ditinggalkan",
+     "k": "kembali ke kertas",
+     "ikon": "awas"
+    }
+   ]
+  }
+ }
+}

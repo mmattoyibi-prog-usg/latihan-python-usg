@@ -285,6 +285,18 @@ Bagaimana organisasi mengubah data menjadi keputusan: komponen, jenis, teknologi
 - [Bab 16: Studi Kasus Metode Pengembangan Sistem (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-16/)
   - Ringkasan: Menggali masalah pengguna menjadi rancangan sistem informasi, memilih waterfall, prototipe, atau agile, lalu menjalankannya dalam kelompok.
   - Tantangan: Memilih metode dari keadaan kasus
+- [Bab 17: Studi Kasus Kebutuhan Organisasi (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-17/)
+  - Ringkasan: Membedakan masalah, keinginan, dan kebutuhan; mencari tahu siapa membutuhkan informasi apa; lalu menyusun prioritas yang bisa diuji.
+  - Tantangan: Kebutuhan di balik permintaan
+- [Bab 18: Sistem Informasi dan Proses Bisnis (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-18/)
+  - Ringkasan: Mengenali proses bisnis, memetakan pelaku dan langkahnya, menemukan waktu tunggu dan pemborosan, lalu memperbaiki alur sebelum mengotomatiskannya.
+  - Tantangan: Mencari waktu yang hilang
+- [Bab 19: Pengembangan Sistem Informasi (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-19/)
+  - Ringkasan: Mengenal enam tahap pengembangan (SDLC), menilai kelayakan, memilih membeli, membangun, atau merangkai, serta mengetahui peran tiap orang.
+  - Tantangan: Memulai proyek dengan benar
+- [Bab 20: Studi Kasus Pengembangan Sistem (materi tambahan)](https://latihan-usg.vercel.app/belajar/konsep-sistem-informasi/bab-20/)
+  - Ringkasan: Belajar dari proyek yang berhasil dan gagal: melacak sebab di tiap tahap, membaca tanda bahaya, dan merancang peluncuran yang lebih aman.
+  - Tantangan: Menyelamatkan proyek yang tersendat
 
 ## Pembuat
 

@@ -1,0 +1,208 @@
+{
+ "bab": 1,
+ "judul": "Kantin Bu Ratna: ramai, tetapi uangnya ke mana?",
+ "cerita": [
+  "Kantin kampus Bu Ratna selalu ramai. Anehnya, uang di laci pas-pasan dan nasi bungkus sering terbuang di sore hari.",
+  "Bu Ratna punya buku catatan, tetapi hanya berisi angka. Ia memintamu membantunya: besok harus memasak berapa porsi?"
+ ],
+ "tugas": "ubah catatan mentah menjadi informasi yang bisa dipakai Bu Ratna memutuskan.",
+ "bukti": [
+  {
+   "judul": "Buku catatan tiga hari",
+   "jenis": "tabel",
+   "kepala": [
+    "Hari",
+    "Dimasak",
+    "Terjual",
+    "Keterangan"
+   ],
+   "baris": [
+    [
+     "Senin",
+     "80",
+     "62",
+     "-"
+    ],
+    [
+     "Selasa",
+     "80",
+     "58",
+     "Hujan siang"
+    ],
+    [
+     "Rabu",
+     "80",
+     "75",
+     "Ada seminar"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Senin: sisa",
+      "n": 18,
+      "label": "18 porsi"
+     },
+     {
+      "j": "Selasa: sisa",
+      "n": 22,
+      "label": "22 porsi"
+     },
+     {
+      "j": "Rabu: sisa",
+      "n": 5,
+      "label": "5 porsi"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Harga",
+   "jenis": "catatan",
+   "isi": [
+    "Modal satu porsi Rp8.000.",
+    "Harga jual satu porsi Rp12.000.",
+    "Nasi yang sisa di sore hari tidak bisa dijual lagi."
+   ]
+  },
+  {
+   "judul": "Obrolan di kantin",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Bu Ratna",
+     "Saya selalu masak 80. Takut kehabisan."
+    ],
+    [
+     "Pegawai (Yuni)",
+     "Kalau hujan sepi, Bu. Kalau ada acara baru habis."
+    ],
+    [
+     "Bu Ratna",
+     "Acaranya kapan saja, saya tidak pernah tahu."
+    ]
+   ]
+  },
+  {
+   "judul": "Papan pengumuman kampus",
+   "jenis": "layar",
+   "kepala": "AGENDA MINGGU INI",
+   "isi": [
+    "Kamis: kuliah biasa, prakiraan hujan",
+    "Jumat: wisuda, 400 tamu"
+   ]
+  }
+ ],
+ "dinilai": [
+  "Data, informasi, dan tindakan dibedakan dengan benar.",
+  "Hitungan memakai angka dari buku catatan.",
+  "Usulan bisa dijalankan besok tanpa membeli apa pun."
+ ],
+ "komik": [
+  {
+   "latar": "toko",
+   "ket": "Siang: kantin penuh.",
+   "tokoh": [
+    {
+     "n": "Bu Ratna",
+     "gaya": "hijab",
+     "muka": "senang",
+     "baju": "#b45309"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Alhamdulillah, ramai terus!"
+    ]
+   ]
+  },
+  {
+   "latar": "toko",
+   "ket": "Sore: nasi masih menumpuk.",
+   "tokoh": [
+    {
+     "n": "Yuni",
+     "gaya": "panjang",
+     "muka": "cemas",
+     "baju": "#0b7f7c"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Bu, sisa 22 bungkus. Dibuang lagi?"
+    ]
+   ]
+  },
+  {
+   "latar": "rumah",
+   "ket": "Malam: menghitung laci.",
+   "tokoh": [
+    {
+     "n": "Bu Ratna",
+     "gaya": "hijab",
+     "muka": "bingung",
+     "baju": "#b45309"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Ramai kok uangnya segini?"
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "kotak",
+   "nilai": "240",
+   "label": "porsi dimasak 3 hari"
+  },
+  {
+   "ikon": "orang",
+   "nilai": "195",
+   "label": "porsi terjual"
+  },
+  {
+   "ikon": "awas",
+   "nilai": "45",
+   "label": "porsi terbuang"
+  },
+  {
+   "ikon": "uang",
+   "nilai": "Rp360 rb",
+   "label": "modal terbuang"
+  }
+ ],
+ "gambar": {
+  "judul": "Dari kejadian menjadi keputusan",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Kejadian",
+     "k": "nasi dimasak dan dibeli",
+     "ikon": "toko"
+    },
+    {
+     "j": "Data",
+     "k": "angka di buku",
+     "ikon": "buku"
+    },
+    {
+     "j": "Informasi",
+     "k": "sisa per hari",
+     "ikon": "grafik"
+    },
+    {
+     "j": "Keputusan",
+     "k": "masak berapa besok",
+     "ikon": "target"
+    }
+   ]
+  }
+ }
+}

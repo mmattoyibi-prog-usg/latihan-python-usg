@@ -1,0 +1,41 @@
+{
+ "bab": 19,
+ "jenis": "konsep",
+ "judul": "Memulai proyek dengan benar",
+ "soal": [
+  "Perpustakaan daerah ingin sistem peminjaman baru. Bantu menyusun tahap, menilai kelayakan, dan memilih jalurnya.",
+  "Soal pilih semua yang benar bisa punya lebih dari satu jawaban. Lulus bila skor minimal 70 persen."
+ ],
+ "rujukan": [
+  "Materi bergambar Bab 19 (Minggu 9 menurut RPS)",
+  "Valacich, J. S., & George, J. F. (2020). Modern Systems Analysis and Design (9th ed.). Pearson. (tercantum di RPS)",
+  "Buku ajar Bab V, XII, dan XIII sebagai bekal"
+ ],
+ "lulus": 0.7,
+ "petunjuk": [
+  {
+   "jenis": "teks",
+   "isi": "Ingat urutannya: tahu masalah, tahu kebutuhan, gambar, buat, coba, rawat."
+  },
+  {
+   "jenis": "buku",
+   "isi": "Buku ajar Bab V membahas pilihan membeli atau membangun, Bab XIII cara berpindah."
+  },
+  {
+   "jenis": "video",
+   "isi": "Buka materi bergambar Bab 19, terutama slide hasil tiap tahap dan tiga jalur."
+  }
+ ],
+ "butir": [
+  {"tipe": "urutkan", "tanya": "Urutkan tahap pengembangan sistem.", "langkah": ["Perencanaan", "Analisis", "Perancangan", "Implementasi", "Pengujian", "Pemeliharaan"], "penjelasan": "Pada metode berulang, urutan ini dijalankan beberapa kali dalam putaran kecil."},
+  {"tipe": "cocokkan", "tanya": "Pasangkan tahap dengan hasilnya.", "pasangan": [["Perencanaan", "Tujuan, anggaran, dan jadwal"], ["Analisis", "Daftar kebutuhan"], ["Perancangan", "Gambar alur, data, dan layar"], ["Pengujian", "Catatan kesesuaian dengan kebutuhan"]], "penjelasan": "Hasil yang bisa diperiksa menandai selesainya tahap."},
+  {"tipe": "seret", "tanya": "Pilah sisi kelayakannya.", "wadah": [{"id": "t", "nama": "Teknis"}, {"id": "b", "nama": "Biaya"}, {"id": "o", "nama": "Orang"}], "butir": [{"teks": "Apakah jaringan menjangkau semua ruang?", "wadah": "t"}, {"teks": "Apakah perangkat lama bisa menjalankannya?", "wadah": "t"}, {"teks": "Berapa biaya langganan per tahun?", "wadah": "b"}, {"teks": "Apakah penghematan sebanding?", "wadah": "b"}, {"teks": "Apakah petugas bersedia memakainya?", "wadah": "o"}, {"teks": "Siapa yang perlu dilatih?", "wadah": "o"}], "penjelasan": "Kelayakan tidak hanya dinilai dari uang."},
+  {"tipe": "pilgan", "tanya": "Kebutuhannya umum, waktunya sebulan, dan tidak ada tim pembuat. Jalur yang paling masuk akal?", "opsi": ["Membangun dari nol", "Membeli atau memakai yang sudah jadi", "Menunggu sampai punya tim", "Merekrut sepuluh pemrogram"], "benar": 1, "penjelasan": "Kebutuhan umum biasanya sudah tersedia dalam bentuk jadi."},
+  {"tipe": "pilgan", "tanya": "Membangun sendiri paling masuk akal ketika…", "opsi": ["Ingin terlihat canggih", "Prosesnya khas dan menjadi keunggulan, serta ada yang merawat", "Anggaran sangat kecil", "Waktunya satu minggu"], "benar": 1, "penjelasan": "Biaya membangun dan merawat harus sebanding dengan kekhasannya."},
+  {"tipe": "pilgan", "tanya": "Tugas utama analis sistem adalah…", "opsi": ["Memperbaiki printer", "Menjembatani kebutuhan pemakai dengan pembuat sistem", "Menandatangani anggaran", "Menjual aplikasi"], "benar": 1, "penjelasan": "Analis menerjemahkan masalah pemakai menjadi kebutuhan yang bisa dibangun."},
+  {"tipe": "cocokkan", "tanya": "Pasangkan cara berpindah dengan artinya.", "pasangan": [["Langsung", "Sistem lama dihentikan, baru dipakai serentak"], ["Sejajar", "Lama dan baru berjalan bersama sementara"], ["Bertahap", "Bagian demi bagian dipindah"], ["Percontohan", "Satu cabang mencoba lebih dulu"]], "penjelasan": "Pilihannya bergantung pada risiko dan tenaga."},
+  {"tipe": "banyak", "tanya": "Mana yang termasuk pemeliharaan? Pilih semua.", "opsi": ["Memperbaiki kesalahan setelah dipakai", "Menyesuaikan dengan aturan baru", "Memperbarui pengamanan", "Memilih nama proyek", "Menulis anggaran awal"], "benar": [0, 1, 2], "penjelasan": "Sistem yang dipakai terus membutuhkan perawatan."},
+  {"tipe": "pilgan", "tanya": "Kapan ukuran berhasil sebaiknya ditentukan?", "opsi": ["Setelah sistem dipakai setahun", "Saat ada keluhan", "Sebelum sistem dibuat", "Tidak perlu"], "benar": 2, "penjelasan": "Tanpa ukuran dan angka awal, berhasil atau tidaknya hanya menjadi pendapat."},
+  {"tipe": "banyak", "tanya": "Apa akibat jika pemakai baru dilibatkan di akhir? Pilih semua yang mungkin.", "opsi": ["Kebutuhan penting terlewat", "Perbaikan menjadi lebih mahal", "Pemakai enggan memakai", "Sistem pasti sempurna", "Pelatihan tidak dibutuhkan"], "benar": [0, 1, 2], "penjelasan": "Masukan yang datang terlambat berarti mengubah yang sudah jadi."}
+ ]
+}

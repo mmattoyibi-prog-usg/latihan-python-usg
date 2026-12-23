@@ -1,0 +1,224 @@
+{
+ "bab": 17,
+ "judul": "Bengkel Jaya Motor: “Motor saya sudah jadi, belum?”",
+ "cerita": [
+  "Bengkel Jaya Motor punya empat mekanik dan satu orang di meja depan. Pelanggan bolak-balik menelepon, dan beberapa mulai pindah ke bengkel sebelah.",
+  "Pemiliknya, Pak Jaya, sudah membuat daftar keinginan: aplikasi, layar besar, dan kamera. Kamu diminta mencari tahu apa yang sebenarnya dibutuhkan."
+ ],
+ "tugas": "gali kebutuhan dari orang dan bukti, bedakan dari keinginan, lalu tentukan yang dikerjakan lebih dulu.",
+ "bukti": [
+  {
+   "judul": "Pengamatan tiga hari",
+   "jenis": "tabel",
+   "kepala": [
+    "Yang dihitung",
+    "Jumlah"
+   ],
+   "baris": [
+    [
+     "Motor masuk",
+     "36"
+    ],
+    [
+     "Pelanggan menelepon lebih dari sekali",
+     "11"
+    ],
+    [
+     "Selesai lewat dari janji",
+     "9"
+    ],
+    [
+     "Tertunda karena menunggu suku cadang",
+     "7"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Menelepon berulang",
+      "n": 11,
+      "label": "11 dari 36"
+     },
+     {
+      "j": "Lewat janji",
+      "n": 9,
+      "label": "9 dari 36"
+     },
+     {
+      "j": "Menunggu suku cadang",
+      "n": 7,
+      "label": "7 dari 36"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Wawancara",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Pelanggan",
+     "Saya tidak masalah menunggu, asal diberi tahu jadinya kapan."
+    ],
+    [
+     "Meja depan (Lina)",
+     "Kalau ada yang tanya, saya jalan ke belakang dan tanya mekanik satu per satu."
+    ],
+    [
+     "Mekanik (Agus)",
+     "Suku cadang habis baru ketahuan waktu motor sudah dibongkar."
+    ],
+    [
+     "Pak Jaya",
+     "Pokoknya saya mau aplikasi seperti bengkel resmi."
+    ]
+   ]
+  },
+  {
+   "judul": "Kartu servis sekarang",
+   "jenis": "layar",
+   "kepala": "KARTU SERVIS",
+   "isi": [
+    "Nama: Pak Budi",
+    "Motor: bebek hitam",
+    "Keluhan: bunyi",
+    "Janji selesai: (kosong)",
+    "Nomor HP: (kosong)"
+   ]
+  },
+  {
+   "judul": "Daftar keinginan Pak Jaya",
+   "jenis": "catatan",
+   "isi": [
+    "Aplikasi di ponsel pelanggan.",
+    "Layar besar di ruang tunggu.",
+    "Kamera di ruang mekanik.",
+    "Anggaran tahun ini Rp4 juta, bukan Rp40 juta."
+   ]
+  }
+ ],
+ "dinilai": [
+  "Kebutuhan diturunkan dari bukti, bukan dari daftar keinginan.",
+  "Tiap kebutuhan menyebut siapa yang membutuhkan dan cara memeriksanya.",
+  "Prioritas masuk akal dengan anggaran."
+ ],
+ "komik": [
+  {
+   "latar": "jalan",
+   "ket": "Pelanggan menelepon untuk ketiga kalinya.",
+   "tokoh": [
+    {
+     "n": "Pak Budi",
+     "gaya": "pendek",
+     "muka": "cemas",
+     "baju": "#b45309"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Motor saya sudah jadi, belum?"
+    ]
+   ]
+  },
+  {
+   "latar": "gudang",
+   "ket": "Lina berjalan ke belakang.",
+   "tokoh": [
+    {
+     "n": "Lina",
+     "gaya": "hijab",
+     "muka": "bingung",
+     "baju": "#0b7f7c",
+     "x": 25
+    },
+    {
+     "n": "Agus",
+     "gaya": "pendek",
+     "muka": "biasa",
+     "baju": "#1d4ed8",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Bebek hitam siapa yang kerjakan?"
+    ],
+    [
+     1,
+     "Bebek hitam ada tiga, Mbak."
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Pak Jaya punya ide.",
+   "tokoh": [
+    {
+     "n": "Pak Jaya",
+     "gaya": "pendek",
+     "muka": "senang",
+     "baju": "#7c3aed"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Kita bikin aplikasi dan pasang layar besar!"
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "roda",
+   "nilai": "36",
+   "label": "motor dalam 3 hari"
+  },
+  {
+   "ikon": "ponsel",
+   "nilai": "11",
+   "label": "menelepon berulang"
+  },
+  {
+   "ikon": "jam",
+   "nilai": "9",
+   "label": "lewat janji"
+  },
+  {
+   "ikon": "kotak",
+   "nilai": "7",
+   "label": "menunggu suku cadang"
+  }
+ ],
+ "gambar": {
+  "judul": "Dari keluhan ke kebutuhan",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Keluhan",
+     "k": "“sudah jadi belum?”",
+     "ikon": "pesan"
+    },
+    {
+     "j": "Masalah",
+     "k": "status tidak diketahui",
+     "ikon": "cari"
+    },
+    {
+     "j": "Informasi",
+     "k": "status tiap motor",
+     "ikon": "mata"
+    },
+    {
+     "j": "Kebutuhan",
+     "k": "status bisa dilihat meja depan",
+     "ikon": "dokumen"
+    }
+   ]
+  }
+ }
+}

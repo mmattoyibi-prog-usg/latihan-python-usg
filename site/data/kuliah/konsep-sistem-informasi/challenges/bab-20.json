@@ -1,0 +1,41 @@
+{
+ "bab": 20,
+ "jenis": "konsep",
+ "judul": "Menyelamatkan proyek yang tersendat",
+ "soal": [
+  "Toko buku Pelita sudah membayar aplikasi stok, tetapi karyawannya tetap memakai buku catatan. Cari sebabnya dan rancang langkah berikutnya.",
+  "Soal pilih semua yang benar bisa punya lebih dari satu jawaban. Lulus bila skor minimal 70 persen."
+ ],
+ "rujukan": [
+  "Materi bergambar Bab 20 (Minggu 10 menurut RPS)",
+  "Valacich, J. S., & George, J. F. (2020). Modern Systems Analysis and Design (9th ed.). Pearson. (tercantum di RPS)",
+  "Buku ajar Bab XIII (penerapan)"
+ ],
+ "lulus": 0.7,
+ "petunjuk": [
+  {
+   "jenis": "teks",
+   "isi": "Lacak ke belakang: di tahap mana hal itu seharusnya ketahuan?"
+  },
+  {
+   "jenis": "buku",
+   "isi": "Buku ajar Bab XIII membahas penerapan dan cara berpindah."
+  },
+  {
+   "jenis": "video",
+   "isi": "Buka materi bergambar Bab 20, terutama slide berhasil menurut siapa dan peluncuran yang lebih aman."
+  }
+ ],
+ "butir": [
+  {"tipe": "pilgan", "tanya": "Aplikasi selesai tepat waktu dan sesuai anggaran, tetapi tidak dipakai. Penilaian yang tepat?", "opsi": ["Berhasil penuh", "Belum berhasil karena masalahnya tidak berkurang", "Berhasil bagi semua pihak", "Tidak bisa dinilai sama sekali"], "benar": 1, "penjelasan": "Manfaat baru muncul kalau sistemnya dipakai."},
+  {"tipe": "seret", "tanya": "Pilah tandanya.", "wadah": [{"id": "s", "nama": "Tanda sehat"}, {"id": "b", "nama": "Tanda bahaya"}], "butir": [{"teks": "Karyawan mencoba contoh tiap minggu", "wadah": "s"}, {"teks": "Batas pekerjaan tertulis dan disepakati", "wadah": "s"}, {"teks": "Keluhan dicatat dan ditindaklanjuti", "wadah": "s"}, {"teks": "Permintaan bertambah tanpa batas", "wadah": "b"}, {"teks": "Pemakai tidak pernah diajak bicara", "wadah": "b"}, {"teks": "Kemajuan hanya diceritakan, tidak ditunjukkan", "wadah": "b"}], "penjelasan": "Tanda bahaya terlihat jauh sebelum peluncuran."},
+  {"tipe": "urutkan", "tanya": "Urutkan peluncuran ulang yang aman.", "langkah": ["Kumpulkan masukan pemakai", "Perbaiki yang paling mengganggu", "Latih pemakai", "Coba di satu bagian", "Ukur hasilnya", "Luaskan bila lulus"], "penjelasan": "Perluasan dilakukan setelah ada bukti."},
+  {"tipe": "cocokkan", "tanya": "Pasangkan kesalahan dengan tahapnya.", "pasangan": [["Karyawan tidak ditanya cara mencatat stok", "Analisis"], ["Contoh layar tidak pernah ditunjukkan", "Perancangan"], ["Dicoba dengan lima judul dari dua ribu", "Pengujian"], ["Dipakai serentak saat musim ramai", "Peluncuran"]], "penjelasan": "Tiap tahap punya kesalahan khasnya."},
+  {"tipe": "pilgan", "tanya": "“Sudah habis Rp15 juta, jadi harus diteruskan.” Apa yang keliru?", "opsi": ["Tidak ada yang keliru", "Biaya yang sudah keluar tidak kembali; yang dilihat biaya dan manfaat ke depan", "Angkanya terlalu kecil", "Seharusnya ditambah dua kali lipat"], "benar": 1, "penjelasan": "Ini jebakan biaya hangus."},
+  {"tipe": "banyak", "tanya": "Mana yang perlu ada dalam rencana uji coba? Pilih semua.", "opsi": ["Ukuran lulus", "Siapa yang mencoba", "Jalan mundur bila gagal", "Lagu pembukaan", "Janji bahwa pasti berhasil"], "benar": [0, 1, 2], "penjelasan": "Uji coba bertujuan belajar, jadi kegagalannya harus aman."},
+  {"tipe": "pilgan", "tanya": "Karyawan bilang “lebih enak pakai buku”. Tanggapan pertama yang terbaik?", "opsi": ["Beri hukuman", "Amati pekerjaannya dan tanyakan bagian mana yang menyulitkan", "Sita bukunya", "Abaikan"], "benar": 1, "penjelasan": "Penolakan sering memuat keterangan tentang bagian yang tidak cocok."},
+  {"tipe": "pilgan", "tanya": "Waktu terbaik untuk mencoba sistem kasir baru?", "opsi": ["Hari pertama diskon besar", "Malam tahun baru", "Pagi hari kerja yang sepi, di satu kasir", "Saat semua karyawan cuti"], "benar": 2, "penjelasan": "Lingkup kecil dan sepi membuat akibat kesalahan ringan."},
+  {"tipe": "banyak", "tanya": "Pelajaran mana yang cukup konkret untuk dijalankan? Pilih semua.", "opsi": ["Tunjukkan contoh kepada karyawan tiap dua minggu", "Uji dengan seluruh daftar judul", "Komunikasi harus lebih baik", "Simpan buku catatan sampai uji dua minggu lulus", "Semua orang harus semangat"], "benar": [0, 1, 3], "penjelasan": "Pelajaran yang baik menyebut tindakan yang bisa diperiksa."},
+  {"tipe": "pilgan", "tanya": "Di tengah proyek, pemilik terus menambah fitur. Langkah yang tepat?", "opsi": ["Terima semua tanpa mengubah jadwal", "Catat, nilai dampaknya, lalu putuskan bersama mana yang masuk", "Tolak semua permintaan", "Hentikan bicara dengan pemilik"], "benar": 1, "penjelasan": "Perubahan wajar, asal akibatnya pada waktu dan biaya disepakati."}
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "bab": 4,
+ "judul": "Percetakan Kilat: komputer baru atau cara baru?",
+ "cerita": [
+  "Percetakan Kilat mendesain spanduk dan undangan memakai tiga komputer. Pekerjaan sering terlambat, dan pemiliknya, Bu Tuti, sudah menerima penawaran tiga komputer baru seharga Rp27 juta.",
+  "Uang yang tersedia Rp6 juta. Ia bertanya kepadamu: berutang untuk komputer baru, atau ada cara lain?"
+ ],
+ "tugas": "cari penyebab lambatnya dari gejala, lalu pilih teknologi yang sesuai pekerjaan dan anggaran.",
+ "bukti": [
+  {
+   "judul": "Hasil pengukuran",
+   "jenis": "tabel",
+   "kepala": [
+    "Komputer",
+    "Buka berkas spanduk",
+    "Memori terpakai",
+    "Umur"
+   ],
+   "baris": [
+    [
+     "Desain 1",
+     "4 menit",
+     "96 persen dari 4 GB",
+     "4 tahun"
+    ],
+    [
+     "Desain 2",
+     "20 detik",
+     "55 persen dari 16 GB",
+     "2 tahun"
+    ],
+    [
+     "Kasir",
+     "Tidak dipakai mendesain",
+     "40 persen dari 4 GB",
+     "5 tahun"
+    ]
+   ],
+   "gambar": {
+    "jenis": "batang",
+    "data": [
+     {
+      "j": "Desain 1",
+      "n": 240,
+      "label": "240 detik"
+     },
+     {
+      "j": "Desain 2",
+      "n": 20,
+      "label": "20 detik"
+     }
+    ]
+   }
+  },
+  {
+   "judul": "Obrolan karyawan",
+   "jenis": "pesan",
+   "pesan": [
+    [
+     "Desainer (Rafi)",
+     "Berkas pelanggan ada di Desain 1 atau di flashdisk saya, kadang di email."
+    ],
+    [
+     "Kasir (Ika)",
+     "Bulan ini tiga berkas hilang, terpaksa mendesain ulang."
+    ],
+    [
+     "Operator cetak",
+     "Saya pernah mencetak versi yang belum disetujui."
+    ]
+   ]
+  },
+  {
+   "judul": "Penawaran penjual",
+   "jenis": "layar",
+   "kepala": "PAKET 3 KOMPUTER BARU",
+   "isi": [
+    "Prosesor terbaru, 32 GB",
+    "Rp27.000.000",
+    "Cicilan 12 bulan tersedia"
+   ]
+  },
+  {
+   "judul": "Pilihan harga di toko (rekaan)",
+   "jenis": "catatan",
+   "isi": [
+    "Tambah memori Desain 1 menjadi 16 GB: Rp500.000.",
+    "Cakram cadangan luar 2 TB: Rp1.100.000.",
+    "Penyimpanan awan untuk usaha kecil: Rp600.000 setahun.",
+    "Internet kantor lancar, jarang putus."
+   ]
+  }
+ ],
+ "dinilai": [
+  "Leher botol ditunjuk dengan angka pengukuran.",
+  "Masalah alat dipisahkan dari masalah cara kerja.",
+  "Pilihan sesuai anggaran dan menyebut rencana saat gagal."
+ ],
+ "komik": [
+  {
+   "latar": "kantor",
+   "ket": "Rafi menunggu berkas terbuka.",
+   "tokoh": [
+    {
+     "n": "Rafi",
+     "gaya": "pendek",
+     "muka": "cemas",
+     "baju": "#1d4ed8"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Empat menit cuma untuk membuka spanduk…"
+    ]
+   ]
+  },
+  {
+   "latar": "toko",
+   "ket": "Pelanggan datang mengambil pesanan.",
+   "tokoh": [
+    {
+     "n": "Pelanggan",
+     "gaya": "panjang",
+     "muka": "kaget",
+     "baju": "#b45309",
+     "x": 25
+    },
+    {
+     "n": "Ika",
+     "gaya": "hijab",
+     "muka": "cemas",
+     "baju": "#0b7f7c",
+     "x": 76
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Kok ini desain yang lama?"
+    ],
+    [
+     1,
+     "Maaf, berkasnya tertukar, Bu."
+    ]
+   ]
+  },
+  {
+   "latar": "kantor",
+   "ket": "Penawaran di meja Bu Tuti.",
+   "tokoh": [
+    {
+     "n": "Bu Tuti",
+     "gaya": "hijab",
+     "muka": "bingung",
+     "baju": "#7c3aed"
+    }
+   ],
+   "balon": [
+    [
+     0,
+     "Rp27 juta. Apa ini jawabannya?"
+    ]
+   ]
+  }
+ ],
+ "angka": [
+  {
+   "ikon": "jam",
+   "nilai": "4 menit",
+   "label": "buka berkas di Desain 1"
+  },
+  {
+   "ikon": "putar",
+   "nilai": "20 detik",
+   "label": "di Desain 2"
+  },
+  {
+   "ikon": "awas",
+   "nilai": "3",
+   "label": "berkas hilang bulan ini"
+  },
+  {
+   "ikon": "uang",
+   "nilai": "Rp6 jt",
+   "label": "anggaran"
+  }
+ ],
+ "gambar": {
+  "judul": "Dari gejala ke pilihan",
+  "diagram": {
+   "jenis": "alur",
+   "butir": [
+    {
+     "j": "Gejala",
+     "k": "lambat dan berkas hilang",
+     "ikon": "awas"
+    },
+    {
+     "j": "Ukur",
+     "k": "waktu dan memori",
+     "ikon": "cari"
+    },
+    {
+     "j": "Sebab",
+     "k": "alat atau cara kerja?",
+     "ikon": "timbang"
+    },
+    {
+     "j": "Pilih",
+     "k": "termurah yang menjawab",
+     "ikon": "centang"
+    }
+   ]
+  }
+ }
+}

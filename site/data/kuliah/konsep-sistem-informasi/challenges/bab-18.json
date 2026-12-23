@@ -1,0 +1,41 @@
+{
+ "bab": 18,
+ "jenis": "konsep",
+ "judul": "Mencari waktu yang hilang",
+ "soal": [
+  "Peminjaman alat laboratorium selesai dalam empat hari, padahal petugas hanya bekerja 12 menit. Cari sebabnya dan perbaiki alurnya.",
+  "Soal pilih semua yang benar bisa punya lebih dari satu jawaban. Lulus bila skor minimal 70 persen."
+ ],
+ "rujukan": [
+  "Materi bergambar Bab 18 (Minggu 7 menurut RPS)",
+  "Valacich, J. S., & George, J. F. (2020). Modern Systems Analysis and Design (9th ed.). Pearson. (tercantum di RPS)",
+  "Buku ajar Bab III (rantai nilai)"
+ ],
+ "lulus": 0.7,
+ "petunjuk": [
+  {
+   "jenis": "teks",
+   "isi": "Tandai tiap langkah: sedang dikerjakan atau sedang menunggu?"
+  },
+  {
+   "jenis": "buku",
+   "isi": "Buku ajar Bab III tentang rantai nilai membantu melihat hubungan antarkegiatan."
+  },
+  {
+   "jenis": "video",
+   "isi": "Buka materi bergambar Bab 18, terutama slide waktu kerja dan urutan memperbaiki proses."
+  }
+ ],
+ "butir": [
+  {"tipe": "pilgan", "tanya": "Proses bisnis paling tepat dijelaskan sebagai…", "opsi": ["Aplikasi yang dibeli perusahaan", "Rangkaian kegiatan yang menghasilkan sesuatu bagi seseorang", "Struktur jabatan", "Laporan keuangan"], "benar": 1, "penjelasan": "Proses dilihat dari pemicu sampai hasilnya diterima."},
+  {"tipe": "urutkan", "tanya": "Urutkan cara memperbaiki proses.", "langkah": ["Petakan proses yang berjalan", "Hilangkan langkah yang tidak perlu", "Sederhanakan urutannya", "Otomatiskan yang sudah benar", "Ukur hasilnya"], "penjelasan": "Otomatisasi dilakukan setelah alurnya benar."},
+  {"tipe": "seret", "tanya": "Pilah kelompok prosesnya untuk sebuah rumah makan.", "wadah": [{"id": "u", "nama": "Proses utama"}, {"id": "p", "nama": "Proses pendukung"}], "butir": [{"teks": "Memasak pesanan", "wadah": "u"}, {"teks": "Mengantar makanan ke meja", "wadah": "u"}, {"teks": "Menerima pesanan pelanggan", "wadah": "u"}, {"teks": "Menggaji karyawan", "wadah": "p"}, {"teks": "Merawat kompor", "wadah": "p"}, {"teks": "Merekrut pelayan", "wadah": "p"}], "penjelasan": "Proses utama langsung menghasilkan yang diterima pelanggan."},
+  {"tipe": "pilgan", "tanya": "Waktu kerja 12 menit, total 4 hari. Kesimpulan yang tepat?", "opsi": ["Petugas bekerja terlalu lambat", "Komputernya harus diganti", "Sebagian besar waktu habis untuk menunggu", "Peminjam terlalu banyak"], "benar": 2, "penjelasan": "Selisih yang besar antara waktu kerja dan total adalah waktu tunggu."},
+  {"tipe": "cocokkan", "tanya": "Pasangkan pemborosan dengan perbaikannya.", "pasangan": [["Berkas dikembalikan karena kurang", "Umumkan syarat di depan"], ["Data diketik ulang di tiap meja", "Pakai satu catatan bersama"], ["Pemohon datang menanyakan status", "Kirim kabar saat status berubah"], ["Berkas menanti tanda tangan", "Tetapkan jam persetujuan"]], "penjelasan": "Perbaikan diarahkan ke sebab pemborosan."},
+  {"tipe": "banyak", "tanya": "Apa saja yang dicatat saat memetakan proses? Pilih semua.", "opsi": ["Urutan langkah", "Pelaku tiap langkah", "Lama menunggu", "Warna seragam petugas", "Harga aplikasi pesaing"], "benar": [0, 1, 2], "penjelasan": "Peta proses memuat langkah, pelaku, dan waktu."},
+  {"tipe": "pilgan", "tanya": "Formulir kertas yang membingungkan dijadikan formulir daring tanpa diubah. Yang paling mungkin terjadi?", "opsi": ["Kesalahan isian tetap ada, hanya pindah tempat", "Semua kesalahan hilang", "Petugas tidak dibutuhkan lagi", "Waktu tunggu pasti nol"], "benar": 0, "penjelasan": "Mendigitalkan tidak memperbaiki rancangan formulirnya."},
+  {"tipe": "pilgan", "tanya": "Proses yang sedang berjalan (as-is) digambar supaya…", "opsi": ["Terlihat bagus di laporan", "Ada dasar untuk menemukan masalah dan pembanding", "Bisa langsung dijual", "Tidak perlu bertanya kepada pelaku"], "benar": 1, "penjelasan": "Tanpa gambaran awal, perbaikan tidak bisa dibuktikan."},
+  {"tipe": "banyak", "tanya": "Ukuran mana yang cocok untuk menilai proses peminjaman? Pilih semua.", "opsi": ["Lama dari pengajuan sampai alat diterima", "Persen pengajuan yang dikembalikan", "Berapa kali peminjam harus datang", "Jumlah logo pada formulir", "Merek komputer petugas"], "benar": [0, 1, 2], "penjelasan": "Ukuran dilihat dari sisi hasil dan penerimanya."},
+  {"tipe": "pilgan", "tanya": "Dalam flowchart, langkah “Berkas lengkap?” digambar dengan…", "opsi": ["Oval", "Persegi panjang", "Belah ketupat", "Jajar genjang"], "benar": 2, "penjelasan": "Belah ketupat menunjukkan keputusan yang bercabang."}
+ ]
+}
